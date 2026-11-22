@@ -29,7 +29,7 @@ YKS öğrencisi her gün yüzlerce soru çözüyor ama nerede iyi, nerede geride
 ## Son güncellemeler
 
 - **Ekim 2026:** Tanıtım ana sayfası; veli panelinde deneme sonuçları ve hedefe kalan net; konu takibi, aralıklı tekrar ve AI pratik soruları; AI maliyet takibi ve bütçe tavanı; veritabanının AB'ye (Frankfurt) taşınması; gece yedeği ve sabah sağlık kontrolü; güvenlik sıkılaştırmaları (AI istek kilidi, fail-closed kontroller, ödeme durumu doğrulaması); sinematik yeni arayüz (ana sayfa ve uygulama içi sayfalar, yapay zekâyla üretilmiş video bölümleri, tema uyumlu e-postalar ve paylaşım görseli); 3 aylık ve yıllık Premium paketleri; bağımlılık güvenlik güncellemeleri
-- **Kasım 2026:** Hata defteri v2 (hata nedeni etiketi, çözümden önce kademeli ipucu, zaman ağırlıklı konu ustalığı); seri dondurma ve günde tek sabah bildirimi; MEBİ ulusal deneme kısayolu; fotoğraftan çözümde önbellek ve haftalık raporlarda toplu (Batch) AI işleme; AI yanıtlarında kriz işaretine destek kartı; güvenlik sıkılaştırmaları (sıkı CSP, dış CDN'siz ikonlar, çıkışta cihaz verisi temizliği, push abonelik doğrulaması, site geneli günlük AI harcama tavanı, veritabanı rol yetkilerinin daraltılması); herkese açık sayfalarda tarayıcı trafiği için kaynak yönetimi; yeni plan yapısı (ücretsiz planda AI özellikleri için deneme hakları, veli panelinde haftalık özet; tam panel ve geçmiş Premium'da); Veri Gir'de kaydedilmemiş dersler için cihazda taslak ve sayfadan çıkış uyarısı; veliye imzalı onay bağlantısıyla açık rıza akışı
+- **Kasım 2026:** Hata defteri v2 (hata nedeni etiketi, çözümden önce kademeli ipucu, zaman ağırlıklı konu ustalığı); seri dondurma ve günde tek sabah bildirimi; MEBİ ulusal deneme kısayolu; fotoğraftan çözümde önbellek ve haftalık raporlarda toplu (Batch) AI işleme; AI yanıtlarında kriz işaretine destek kartı; güvenlik sıkılaştırmaları (sıkı CSP, dış CDN'siz ikonlar, çıkışta cihaz verisi temizliği, push abonelik doğrulaması, site geneli günlük AI harcama tavanı, veritabanı rol yetkilerinin daraltılması); herkese açık sayfalarda tarayıcı trafiği için kaynak yönetimi; yeni plan yapısı (ücretsiz planda AI özellikleri için deneme hakları, veli panelinde haftalık özet; tam panel ve geçmiş Premium'da); Veri Gir'de kaydedilmemiş dersler için cihazda taslak ve sayfadan çıkış uyarısı; veliye imzalı onay bağlantısıyla açık rıza akışı; sosyal medyadan gelenler için telefona özel karşılama sayfası ve kişisel veri içermeyen kayıt hunisi ölçümü; e-posta gönderim kotası koruması (kritik e-postalara ayrılmış pay, günlük hatırlatmada önce push bildirimi)
 - **Yolda:** LGS (7–8. sınıf) modu geliştirme aşamasında
 
 ## Özellikler
@@ -45,6 +45,7 @@ YKS öğrencisi her gün yüzlerce soru çözüyor ama nerede iyi, nerede geride
 | 🎯 **Üniversite** | YÖKATLAS 2025 + 2026 verisi, başarı sırasına göre eşleşen programlar, hedef bölüme kalan net; herkese açık bölüm/program sayfaları ve puan hesaplayıcı |
 | 👨‍👩‍👦 **Veli Paneli** | E-posta daveti, haftalık özet (ücretsiz); 30 günlük grafikler, geçmiş haftalar, tüm denemeler ve hedef analizi Premium'da (kısıt sunucuda uygulanıyor); haftalık rapor, ısı haritası, deneme sonuçları, sınava kalan gün ve hedefe kalan net, mesaj gönderme; 3-5 gün kayıt girilmezse veliye nazik hatırlatma e-postası |
 | 🔥 **Motivasyon** | Duolingo tarzı seri (streak) ve seri dondurma hakkı (her 7 günde 1, en fazla 2), kilometre taşları, günde tek sabah bildirimi (tekrar bekleyen hatalar ve günün odağı), push bildirimleri, paylaşılabilir haftalık başarı kartı (story formatı), "arkadaşını getir" |
+| 📱 **Karşılama** | Sosyal medyadan gelenler için telefona özel tek ekranlık karşılama sayfası: örnek zayıf konu görünümü, tek "Ücretsiz başla" düğmesi ve kayıtta neler istendiğini (18 yaş altında veli e-postası, kart istenmemesi) önceden anlatan kutu |
 | 💎 **Premium** | 7 gün deneme, aylık, 3 aylık, yıllık ve "YKS'ye kadar" paketler, "velinden iste" ödeme linki; ücretsiz planda AI koç, soru çözümü ve pratik soru için tek seferlik deneme hakları, Premium'da günlük adil kullanım |
 | 🎬 **Tasarım** | Sinematik arayüz (koyu-sıcak tonlar, serif başlıklar); ana sayfada yapay zekâyla (Google Veo) üretilmiş döngü videoları: yalnızca geniş ekranda ve bölüm görünürken yüklenir, telefonda sabit kare gösterilir |
 | 📴 **Offline** | Telefona uygulama olarak yüklenebilen PWA; internet yokken kayıtlar kuyruğa alınıp bağlantı gelince gönderiliyor |
@@ -123,7 +124,9 @@ flowchart LR
 - Her sabah otomatik sağlık kontrolü (yayın durumu ve sayfalar) ve salt okunur bir AI ajanının hazırladığı durum raporu: hatalar, veritabanı uyarıları, kullanım sayıları, yedek sonucu
 - On binlerce herkese açık program sayfası için kaynak yönetimi: 30 günlük ISR, bağlantılarda ön yükleme kapalı, agresif tarayıcılar sayfa üretilmeden reddediliyor; program sayfaları yalnızca site içi gezinmede üretiliyor
 - Önizleme (Preview) derlemeleri gizli anahtar olmadan çalışıyor: e-posta, veritabanı yönetici ve AI istemcileri ihtiyaç anında oluşturuluyor
-- Hatırlatma, haftalık rapor e-postaları ve sabah bildirimi Vercel cron ile; aynı e-postanın iki kez gitmesi veritabanı kaydıyla engelleniyor
+- Hatırlatma, haftalık rapor e-postaları ve sabah bildirimi Vercel cron ile; aynı e-postanın iki kez gitmesi veritabanı kaydıyla engelleniyor. Günlük hatırlatma önce web push ile gidiyor, push yoksa e-postaya düşüyor
+- E-posta kotası koruması: gönderimler Redis'te günlük sayılıyor; rutin e-postalar sınıra yaklaşınca duruyor ve kalan pay veli onayı, doğrulama gibi kritik e-postalara ayrılıyor; o gün gidemeyen haftalık raporlar sonraki günlerde yeniden deneniyor
+- Kayıt hunisi ölçümü (Vercel Web Analytics özel olayları): karşılama, form açılışı, gönderim, hata türü ve tamamlanma adımları yalnızca kategori olarak ölçülüyor; ad, e-posta ya da girilen değerler gönderilmiyor
 
 **Uyumluluk (KVKK)**
 - 18 yaş altı kayıtta veli beyanı, veliye bilgilendirme e-postası ve imzalı, süreli "Onaylıyorum" bağlantısı; 15 yaş altındaki öğrencide veli onayı gelmeden AI özellikleri açılmıyor
@@ -132,7 +135,7 @@ flowchart LR
 
 ## Teknolojiler
 
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4` `Supabase (PostgreSQL, Auth, Storage)` `Claude API` `Upstash Redis` `Resend` `Web Push` `Recharts` `Sentry` `Vercel` `Railway` `Python` `Shopier` `GitHub Actions` `Google Veo`
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4` `Supabase (PostgreSQL, Auth, Storage)` `Claude API` `Upstash Redis` `Resend` `Web Push` `Recharts` `Sentry` `Vercel` `Vercel Web Analytics` `Railway` `Python` `Shopier` `GitHub Actions` `Google Veo`
 
 ## Bu depodaki dosyalar
 
