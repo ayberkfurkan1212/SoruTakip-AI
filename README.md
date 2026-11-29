@@ -29,7 +29,7 @@ YKS öğrencisi her gün yüzlerce soru çözüyor ama nerede iyi, nerede geride
 ## Son güncellemeler
 
 - **Ekim 2026:** Tanıtım ana sayfası; veli panelinde deneme sonuçları ve hedefe kalan net; konu takibi, aralıklı tekrar ve AI pratik soruları; AI maliyet takibi ve bütçe tavanı; veritabanının AB'ye (Frankfurt) taşınması; gece yedeği ve sabah sağlık kontrolü; güvenlik sıkılaştırmaları (AI istek kilidi, fail-closed kontroller, ödeme durumu doğrulaması); sinematik yeni arayüz (ana sayfa ve uygulama içi sayfalar, yapay zekâyla üretilmiş video bölümleri, tema uyumlu e-postalar ve paylaşım görseli); 3 aylık ve yıllık Premium paketleri; bağımlılık güvenlik güncellemeleri
-- **Kasım 2026:** Hata defteri v2 (hata nedeni etiketi, çözümden önce kademeli ipucu, zaman ağırlıklı konu ustalığı); seri dondurma ve günde tek sabah bildirimi; MEBİ ulusal deneme kısayolu; fotoğraftan çözümde önbellek ve haftalık raporlarda toplu (Batch) AI işleme; AI yanıtlarında kriz işaretine destek kartı; güvenlik sıkılaştırmaları (sıkı CSP, dış CDN'siz ikonlar, çıkışta cihaz verisi temizliği, push abonelik doğrulaması, site geneli günlük AI harcama tavanı, veritabanı rol yetkilerinin daraltılması); herkese açık sayfalarda tarayıcı trafiği için kaynak yönetimi; yeni plan yapısı (ücretsiz planda AI özellikleri için deneme hakları, veli panelinde haftalık özet; tam panel ve geçmiş Premium'da); Veri Gir'de kaydedilmemiş dersler için cihazda taslak ve sayfadan çıkış uyarısı; veliye imzalı onay bağlantısıyla açık rıza akışı; sosyal medyadan gelenler için telefona özel karşılama sayfası ve kişisel veri içermeyen kayıt hunisi ölçümü; e-posta gönderim kotası koruması (kritik e-postalara ayrılmış pay, günlük hatırlatmada önce push bildirimi)
+- **Kasım 2026:** Hata defteri v2 (hata nedeni etiketi, çözümden önce kademeli ipucu, zaman ağırlıklı konu ustalığı); seri dondurma ve günde tek sabah bildirimi; MEBİ ulusal deneme kısayolu; fotoğraftan çözümde önbellek ve haftalık raporlarda toplu (Batch) AI işleme; AI yanıtlarında kriz işaretine destek kartı; güvenlik sıkılaştırmaları (sıkı CSP, dış CDN'siz ikonlar, çıkışta cihaz verisi temizliği, push abonelik doğrulaması, site geneli günlük AI harcama tavanı, veritabanı rol yetkilerinin daraltılması); herkese açık sayfalarda tarayıcı trafiği için kaynak yönetimi; yeni plan yapısı (ücretsiz planda AI özellikleri için deneme hakları, veli panelinde haftalık özet; tam panel ve geçmiş Premium'da); Veri Gir'de kaydedilmemiş dersler için cihazda taslak ve sayfadan çıkış uyarısı; veliye imzalı onay bağlantısıyla açık rıza akışı; sosyal medyadan gelenler için telefona özel karşılama sayfası ve kişisel veri içermeyen kayıt hunisi ölçümü; e-posta gönderim kotası koruması (kritik e-postalara ayrılmış pay, günlük hatırlatmada önce push bildirimi); haftalık "Bu hafta zorlandığın 3 konu" kartı ve e-posta bölümü, hata defterinde otomatik konu etiketleme; herkese açık bölüm sayfalarında YÖK verisinden hesaplanan sıra dağılımı, şehir özeti, sık sorulan sorular ve benzer bölümler; güvenlik sıkılaştırmaları (kayıt ve girişte CAPTCHA, oturumlu sayfalarda nonce tabanlı CSP, veli çıkışında tüm cihazlarda oturum kapatma, veritabanı yazmalarında aralık ve uzunluk kısıtları, hata izlemede kişisel veri toplamanın kapatılması); AI istemlerinden öğrenci adının tamamen çıkarılması; Premium'un App Store ve Google Play uygulamalarına taşınması için sitede ödemenin kapatılması (ücretsiz plan aynen sürüyor)
 - **Yolda:** LGS (7–8. sınıf) modu geliştirme aşamasında
 
 ## Özellikler
@@ -39,14 +39,14 @@ YKS öğrencisi her gün yüzlerce soru çözüyor ama nerede iyi, nerede geride
 | 📝 **Takip** | TYT/AYT ders ve konu bazlı D/Y/B kaydı (kaydedilmemiş dersler cihazda taslak olarak korunuyor), deneme takibi (MEBİ ulusal denemeleri için hazır kısayol), haftalık hedef, çalışma takvimi, Pomodoro |
 | 📊 **Analiz** | Haftalık ve 30 günlük net grafikleri, geçen haftayla karşılaştırma, paylaşılabilir PNG rapor kartı |
 | 🤖 **AI Koç** | Konu analizi, deneme yorumu, haftalık çalışma planı, günlük öneri, hata nedeni dağılımına göre yorum (Claude API) |
-| 📕 **Hata Defteri** | Yanlış sorunun fotoğrafı, AI ile çözüm, ders/konu/zorluk tespiti ve güven skoru; hata nedeni etiketi (Bilgi · İşlem · Dikkat · Süre · Okuma; AI önerir, öğrenci tek dokunuşla değiştirir) ve neden dağılımı; çözümden önce tek tek açılan 3 kademeli ipucu (kavram → strateji → ilk adım); FSRS ile aralıklı tekrar ("Bugün tekrar et" listesi), ipucu kullanımı tekrar aralığına yansıyor |
-| 🧠 **Konu Takibi** | TYT/AYT konu listesi, zaman ağırlıklı konu ustalığı (Beta-Binomial; az soru çözülen konu da değerlendiriliyor), Zayıf / Gelişiyor / Sağlam bantları, en zayıf konular |
+| 📕 **Hata Defteri** | Yanlış sorunun fotoğrafı, AI ile çözüm, ders/konu/zorluk tespiti ve güven skoru; hata nedeni etiketi (Bilgi · İşlem · Dikkat · Süre · Okuma; AI önerir, öğrenci tek dokunuşla değiştirir) ve neden dağılımı; çözümden önce tek tek açılan 3 kademeli ipucu (kavram → strateji → ilk adım); FSRS ile aralıklı tekrar ("Bugün tekrar et" listesi), ipucu kullanımı tekrar aralığına yansıyor; konusu resmi listede olmayan hatalara soru metninden otomatik konu etiketi (düşük güvenli tahminler kullanılmıyor) |
+| 🧠 **Konu Takibi** | TYT/AYT konu listesi, zaman ağırlıklı konu ustalığı (Beta-Binomial; az soru çözülen konu da değerlendiriliyor), Zayıf / Gelişiyor / Sağlam bantları, en zayıf konular; haftalık raporda "Bu hafta zorlandığın 3 konu" kartı (yanlış/boş sayıları ve geçen haftayla karşılaştırma kodda hesaplanıyor, AI her konu için neden ve görev öneriyor; aynı bölüm haftalık e-postada) |
 | ✏️ **Pratik Soru** | Yanlış yapılan konudan YKS formatında (5 şık) AI soruları; her soru ayrı bir model çağrısıyla bağımsız doğrulanıyor |
-| 🎯 **Üniversite** | YÖKATLAS 2025 + 2026 verisi, başarı sırasına göre eşleşen programlar, hedef bölüme kalan net; herkese açık bölüm/program sayfaları ve puan hesaplayıcı |
+| 🎯 **Üniversite** | YÖKATLAS 2025 + 2026 verisi, başarı sırasına göre eşleşen programlar, hedef bölüme kalan net; herkese açık bölüm/program sayfaları ve puan hesaplayıcı; bölüm sayfalarında veriden hesaplanan sıra dağılımı, en çok programın olduğu şehirler, sık sorulan sorular ve benzer bölümlere bağlantılar |
 | 👨‍👩‍👦 **Veli Paneli** | E-posta daveti, haftalık özet (ücretsiz); 30 günlük grafikler, geçmiş haftalar, tüm denemeler ve hedef analizi Premium'da (kısıt sunucuda uygulanıyor); haftalık rapor, ısı haritası, deneme sonuçları, sınava kalan gün ve hedefe kalan net, mesaj gönderme; 3-5 gün kayıt girilmezse veliye nazik hatırlatma e-postası |
 | 🔥 **Motivasyon** | Duolingo tarzı seri (streak) ve seri dondurma hakkı (her 7 günde 1, en fazla 2), kilometre taşları, günde tek sabah bildirimi (tekrar bekleyen hatalar ve günün odağı), push bildirimleri, paylaşılabilir haftalık başarı kartı (story formatı), "arkadaşını getir" |
 | 📱 **Karşılama** | Sosyal medyadan gelenler için telefona özel tek ekranlık karşılama sayfası: örnek zayıf konu görünümü, tek "Ücretsiz başla" düğmesi ve kayıtta neler istendiğini (18 yaş altında veli e-postası, kart istenmemesi) önceden anlatan kutu |
-| 💎 **Premium** | 7 gün deneme, aylık, 3 aylık, yıllık ve "YKS'ye kadar" paketler, "velinden iste" ödeme linki; ücretsiz planda AI koç, soru çözümü ve pratik soru için tek seferlik deneme hakları, Premium'da günlük adil kullanım |
+| 💎 **Premium · Yakında** | Ücretli plan App Store ve Google Play uygulamalarıyla gelecek; sitede ödeme şimdilik kapalı ve sayfalarda "yakında" karşılaştırması gösteriliyor. Ücretsiz plan aynen sürüyor: AI koç, soru çözümü ve pratik soru için tek seferlik deneme hakları, veli panelinde haftalık özet |
 | 🎬 **Tasarım** | Sinematik arayüz (koyu-sıcak tonlar, serif başlıklar); ana sayfada yapay zekâyla (Google Veo) üretilmiş döngü videoları: yalnızca geniş ekranda ve bölüm görünürken yüklenir, telefonda sabit kare gösterilir |
 | 📴 **Offline** | Telefona uygulama olarak yüklenebilen PWA; internet yokken kayıtlar kuyruğa alınıp bağlantı gelince gönderiliyor |
 
@@ -91,12 +91,16 @@ flowchart LR
 **Güvenlik**
 - Her tabloda Row Level Security: öğrenci yalnızca kendi verisine erişir, kimlik `auth.uid()` üzerinden çözülür
 - Sunucu tarafında kimlik: API'ler öğrenci kimliğini istek gövdesinden değil oturumdan alır (IDOR koruması)
-- Veli oturumu HMAC imzalı, `httpOnly` çerezle sunucuda doğrulanıyor
+- Veli oturumu HMAC imzalı, `httpOnly` çerezle sunucuda doğrulanıyor; oturum sürümlü olduğu için çıkış yapılınca o veliye ait tüm cihazlardaki oturumlar kapanıyor
+- Kayıt, giriş, şifre sıfırlama ve şifre değiştirmede Cloudflare Turnstile CAPTCHA; kimlik doğrulama hataları kullanıcıya teknik ayrıntı içermeyen Türkçe mesajlarla gösteriliyor
+- Proxy, oturumu imzası doğrulanmış token bilgisinden okuyor
 - Upstash Redis ile IP bazlı rate limit ve öğrenci başına AI kotası; AI uç noktalarında öğrenci başına aynı anda tek istek (Redis kilidi), böylece eşzamanlı isteklerle kota aşılamıyor
 - Yetki ve bütçe kontrolleri hata anında kapalı kalıyor (fail-closed): altyapı yanıt vermezse erişim açılmıyor
 - E-posta gönderen uçlarda öğrenci başına günlük sınır ve sabit konu satırı (oltalama için kötüye kullanılamıyor)
 - Çıkışta cihaz temizliği: push aboneliği sunucudan ve tarayıcıdan, çevrimdışı kuyruk ve sayfa önbelleği cihazdan siliniyor; push abonelikleri yalnızca bilinen bildirim servislerinden kabul ediliyor
-- Veritabanı rolleri en az yetki ilkesiyle: oturumsuz erişim yalnızca herkese açık katalog verisini okuyabiliyor, istemci rolünden gereksiz yazma yetkileri kaldırıldı
+- Veritabanı rolleri en az yetki ilkesiyle: oturumsuz erişim yalnızca herkese açık katalog verisini okuyabiliyor, istemci rolünden gereksiz yazma yetkileri kaldırıldı; tarayıcının doğrudan yazdığı tablolarda aralık ve uzunluk kısıtları (CHECK) var
+- Giriş gerektiren öğrenci ve veli sayfalarında her istekte yeni nonce ile `strict-dynamic` CSP (satır içi script yasak); herkese açık sayfalarda önbelleği bozmayan genel CSP
+- Hata izleme (Sentry) kişisel veri toplamadan çalışıyor: çerez, istek gövdesi, kullanıcı bilgisi ve URL sorguları açıkça kapalı
 - Güvenlik başlıkları (script, bağlantı, görsel ve font kaynaklarını kısıtlayan sıkı CSP, COOP, HSTS, `nosniff`; dış CDN yok, ikonlar kendi sunucusundan), hata defteri fotoğrafları özel depoda ve kısa süreli imzalı URL'lerle sunuluyor
 
 **Yapay zekâ**
@@ -106,9 +110,12 @@ flowchart LR
 - Her AI çağrısı token ve maliyetiyle kaydediliyor; öğrenci başına aylık bütçe tavanı ve site geneli günlük harcama tavanı var, tavana yaklaşınca daha ucuz modele geçiliyor
 - Fotoğraftan çözüm önbelleği: aynı görsel (SHA-256) tekrar gelirse model çağrılmıyor ve öğrencinin hakkı düşmüyor; kayıt başkalarına yalnızca birden fazla öğrencinin bağımsız çözümü aynı şıkta buluşunca veriliyor, fotoğraf saklanmıyor
 - Haftalık rapor yorumları Message Batches API ile toplu işleniyor (yarı maliyet); toplu iş bitmezse anlık çağrıya düşülüyor
+- Konu etiketleme: model yalnızca resmi konu listesindeki bir seçeneği seçebiliyor (enum şeması), güveni düşük tahminler rapora girmiyor; model seçimi için 50 soruluk bir değerlendirme setiyle yerel (Ollama) ve Claude modelleri karşılaştırıldı
+- Haftalık zayıf konu yorumu mevcut toplu rapor çağrısına araç şemasıyla eklendi, ek AI çağrısı yok
 - İpucu merdiveninde cevabı ele veren ipuçları sunucuda eleniyor; AI yanıtında kriz işareti varsa destek kartı (112, ALO 183) gösteriliyor, içerik saklanmıyor
 
 **Ödeme ve iş modeli**
+- Ücretli plan mobil mağaza uygulamalarına taşınıyor: sitede yeni ödeme ve deneme tek bir bayrakla kapatıldı, önceden başlamış ödemelerin bildirimleri işlenmeye devam ediyor
 - Shopier entegrasyonu: imza doğrulamalı bildirim, sipariş Shopier API'sinden yeniden okunuyor ve yalnızca açıkça "ödendi" durumundakiler işleniyor; her ödeme isteği yalnızca bir kez kredilendirilir
 - Fiyat ve süre her zaman sunucuda hesaplanıyor. "YKS'ye kadar" paketin süresi ödeme anında sınav tarihine göre belirleniyor.
 - Ücretsiz plan limitleri veritabanı trigger'larıyla ve sunucuda uygulanıyor, istemciden aşılamıyor; veli panelindeki plan kısıtı da API düzeyinde
@@ -116,6 +123,7 @@ flowchart LR
 
 **Veri**
 - Railway üzerindeki Python servisi YÖKATLAS'tan 20.000+ programı çekip yıllık olarak güncelliyor
+- SEO: site haritası en çok aranan bölümlere odaklanıyor; bölüm sayfalarındaki özet ve sık sorulan sorular (`FAQPage` yapılandırılmış verisi) doğrudan YÖK verisinden hesaplanıyor, veride karşılığı olmayan soru üretilmiyor
 - 308 TYT/AYT konusu, sınav tarihleri cron + AI web araması ile otomatik güncelleniyor
 
 **Altyapı ve operasyon**
@@ -130,12 +138,12 @@ flowchart LR
 
 **Uyumluluk (KVKK)**
 - 18 yaş altı kayıtta veli beyanı, veliye bilgilendirme e-postası ve imzalı, süreli "Onaylıyorum" bağlantısı; 15 yaş altındaki öğrencide veli onayı gelmeden AI özellikleri açılmıyor
-- Açık rıza modali, aydınlatma metni, veri işleme envanteri; AI istemlerine yalnızca öğrencinin ilk adı gidiyor
+- Açık rıza modali, aydınlatma metni, veri işleme envanteri; AI istemlerine öğrenci adı gönderilmiyor; modele giden soru metinlerinden e-posta, telefon ve ad satırları temizleniyor
 - Tek tıkla hesap silme: tüm kayıtlar, fotoğraflar ve e-posta gönderim kayıtları siliniyor
 
 ## Teknolojiler
 
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4` `Supabase (PostgreSQL, Auth, Storage)` `Claude API` `Upstash Redis` `Resend` `Web Push` `Recharts` `Sentry` `Vercel` `Vercel Web Analytics` `Railway` `Python` `Shopier` `GitHub Actions` `Google Veo`
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4` `Supabase (PostgreSQL, Auth, Storage)` `Claude API` `Upstash Redis` `Resend` `Web Push` `Recharts` `Sentry` `Vercel` `Vercel Web Analytics` `Railway` `Python` `Shopier` `Cloudflare Turnstile` `GitHub Actions` `Google Veo`
 
 ## Bu depodaki dosyalar
 
